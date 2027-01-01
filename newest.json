@@ -1,0 +1,16 @@
+{
+  "format": 1,
+  "date": "2027-01-01",
+  "files": [
+    {
+      "name": "pakistan.pmtiles",
+      "bytes": 237841764,
+      "sha256": "31971ef09ada65b9fc240673d4fced01ba9f24567263c44a958b97e546c3febf"
+    },
+    {
+      "name": "pakistan.roads",
+      "bytes": 28409752,
+      "sha256": "b9bb5d5d42b926b7fe3d30988db4031649d25f29e7e79a2dfe80684665883010"
+    }
+  ]
+}
