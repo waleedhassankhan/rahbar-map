@@ -1,9 +1,16 @@
-# Rahbar map
+# Rahbar
+
+## Get the app
+
+**[Download Rahbar for Android](https://github.com/waleedhassankhan/rahbar-map/releases/download/app-1.1.0/Rahbar.apk)** (68 MB, trial version).
+[How to install, and what to know first](https://github.com/waleedhassankhan/rahbar-map/releases/tag/app-1.1.0)
+
+## The map
 
 The offline map of Pakistan for **Rahbar**, a free Android app that guides
 people through an emergency, even without internet.
 
-The files are under **Releases**. The app downloads them by itself and checks
+The map files are under **Releases**. The app downloads them by itself and checks
 them before use.
 
 | File | What it is | Size |
